@@ -1,0 +1,17 @@
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials.json
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+cdk.out/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

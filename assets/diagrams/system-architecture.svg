@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-label="ProofLoop Autonomous Remediation Architecture">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0E1529"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="540" rx="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="538" rx="21" fill="none" stroke="#334155" stroke-opacity="0.6" stroke-width="1.5"/>
+
+  <rect x="48" y="36" width="196" height="28" rx="14" fill="#0F2929" stroke="#2DD4BF" stroke-opacity="0.5"/>
+  <text x="146" y="55" text-anchor="middle" fill="#5EEAD4" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.8">AWS ARCHITECTURE</text>
+  <text x="48" y="96" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="28" font-weight="700">ProofLoop — Closed-Loop Autonomous Remediation</text>
+  <text x="48" y="120" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="14">5 cooperative AI agents + independent verification engines + cryptographically signed Proof Packs on AWS ECS.</text>
+
+  <!-- Edge -->
+  <rect x="48" y="160" width="220" height="170" rx="14" fill="#131C31" stroke="#38BDF8" stroke-opacity="0.45"/>
+  <text x="158" y="190" text-anchor="middle" fill="#7DD3FC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700">PORTAL &amp; AUTH</text>
+  <text x="158" y="216" text-anchor="middle" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700">React 19 + Vite</text>
+  <text x="158" y="242" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">CloudFront + S3 (OAC)</text>
+  <text x="158" y="264" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">AWS Cognito (JWT + RBAC)</text>
+  <text x="158" y="284" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">AI Analysis Drawer</text>
+  <text x="158" y="304" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">WebSocket Live Updates</text>
+
+  <!-- FastAPI Backend -->
+  <rect x="308" y="160" width="265" height="170" rx="14" fill="#161C38" stroke="#6366F1" stroke-opacity="0.55"/>
+  <rect x="308" y="160" width="265" height="3.5" rx="2" fill="url(#accent)"/>
+  <text x="440" y="190" text-anchor="middle" fill="#A5B4FC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700">BACKEND RUNTIME</text>
+  <text x="440" y="216" text-anchor="middle" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700">FastAPI on ECS Fargate</text>
+  <text x="440" y="242" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">ALB + Python 3.13</text>
+  <text x="440" y="264" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">5-Agent Orchestrator</text>
+  <text x="440" y="284" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">STS AssumeRole (ExternalId)</text>
+  <text x="440" y="304" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">Correlation ID Middleware</text>
+
+  <!-- Bedrock & Verification -->
+  <rect x="613" y="160" width="275" height="170" rx="14" fill="#19163B" stroke="#A855F7" stroke-opacity="0.55"/>
+  <text x="750" y="190" text-anchor="middle" fill="#D8B4FE" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700">AI &amp; OBSERVABILITY</text>
+  <text x="750" y="216" text-anchor="middle" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700">Amazon Bedrock</text>
+  <text x="750" y="242" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">Claude Haiku 4.5 · Nova 2 Lite</text>
+  <text x="750" y="264" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">Bedrock Guardrails (Prompt Attack)</text>
+  <text x="750" y="284" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">CloudWatch Logs &amp; Metrics</text>
+  <text x="750" y="304" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">Tesseract OCR Evidence Parsing</text>
+
+  <!-- Storage & Proof Packs -->
+  <rect x="928" y="160" width="224" height="170" rx="14" fill="#10202C" stroke="#2DD4BF" stroke-opacity="0.55"/>
+  <text x="1040" y="190" text-anchor="middle" fill="#5EEAD4" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700">IMMUTABLE PROOF</text>
+  <text x="1040" y="216" text-anchor="middle" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700">DynamoDB &amp; S3</text>
+  <text x="1040" y="242" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">Claims + Append-Only Audit</text>
+  <text x="1040" y="264" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">SHA-256 Digest + ECDSA P-256</text>
+  <text x="1040" y="284" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">S3 Object Lock (365 Days)</text>
+  <text x="1040" y="304" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">Deterministic Closure Gate</text>
+
+  <line x1="268" y1="245" x2="304" y2="245" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <line x1="573" y1="245" x2="609" y2="245" stroke="#A78BFA" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <line x1="888" y1="245" x2="924" y2="245" stroke="#2DD4BF" stroke-width="2.2" marker-end="url(#arrow)"/>
+
+  <rect x="48" y="366" width="1104" height="126" rx="16" fill="#0F172A" stroke="#334155"/>
+  <rect x="48" y="366" width="1104" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="76" y="400" fill="#5EEAD4" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="0.8">KEY PERSONAL CONTRIBUTION AREA — FULL-STACK PIPELINE, RESILIENCE &amp; PRODUCTION FIXES</text>
+  <text x="76" y="430" fill="#E2E8F0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="13.5">• AI Analysis Drawer, Ask Agent checkpoint questions, WebSocket real-time updates &amp; OCR integration</text>
+  <text x="76" y="456" fill="#E2E8F0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="13.5">• Live Action Executor, tenant-managed remediation, target registry fallback &amp; ApprovalRecord.public_view</text>
+  <text x="76" y="482" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• Bedrock exponential backoff retries, pagination, correlation ID middleware, Playwright E2E &amp; CDK cycle resolution</text>
+</svg>
