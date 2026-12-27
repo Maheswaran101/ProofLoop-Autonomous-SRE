@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="ProofLoop Mission Control SRE Hero Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05080D"/>
+      <stop offset="55%" stop-color="#081219"/>
+      <stop offset="100%" stop-color="#061412"/>
+    </linearGradient>
+    <radialGradient id="emeraldGlow" cx="82%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="15%" cy="80%" r="45%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sreBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="55%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#4ADE80"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="380" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="22" fill="url(#emeraldGlow)"/>
+  <rect width="1200" height="380" rx="22" fill="url(#cyanGlow)"/>
+  <rect x="1" y="1" width="1198" height="378" rx="21" fill="none" stroke="#22C55E" stroke-opacity="0.32" stroke-width="1.5"/>
+
+  <!-- Left SRE Copy -->
+  <rect x="56" y="48" width="246" height="28" rx="6" fill="#071F19" stroke="#22C55E" stroke-opacity="0.55"/>
+  <text x="179" y="66" text-anchor="middle" fill="#4ADE80" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">&gt;_ AUTONOMOUS SRE · AWS ECS</text>
+
+  <text x="56" y="140" fill="#F0FDF4" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.2">ProofLoop</text>
+  <text x="56" y="180" fill="#67E8F9" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="17" font-weight="600">VERIFY FIRST. CLOSE SECOND. PROVE ALWAYS.</text>
+  <text x="56" y="218" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="14.5">5 cooperative AI agents investigate, remediate, and verify</text>
+  <text x="56" y="240" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="14.5">cloud incidents — sealing recovery inside signed Proof Packs.</text>
+
+  <!-- Left Badges -->
+  <rect x="56" y="274" width="150" height="34" rx="6" fill="#0B1F16" stroke="#22C55E" stroke-opacity="0.55"/>
+  <text x="131" y="295" text-anchor="middle" fill="#4ADE80" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">30 COMMITS · P0</text>
+
+  <rect x="218" y="274" width="160" height="34" rx="6" fill="#0A1D29" stroke="#06B6D4" stroke-opacity="0.55"/>
+  <text x="298" y="295" text-anchor="middle" fill="#67E8F9" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">ECDSA P-256 LOCK</text>
+
+  <rect x="390" y="274" width="150" height="34" rx="6" fill="#111827" stroke="#475569"/>
+  <text x="465" y="295" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">103+ TESTS PASS</text>
+
+  <!-- Right Terminal Card -->
+  <rect x="668" y="48" width="476" height="284" rx="14" fill="#0B1117" stroke="#334155" stroke-width="1.5"/>
+  <rect x="668" y="48" width="476" height="32" rx="14" fill="#111A24"/>
+  <rect x="668" y="66" width="476" height="14" fill="#111A24"/>
+  <circle cx="690" cy="64" r="5" fill="#EF4444"/>
+  <circle cx="708" cy="64" r="5" fill="#F59E0B"/>
+  <circle cx="726" cy="64" r="5" fill="#22C55E"/>
+  <text x="748" y="68" fill="#64748B" font-family="ui-monospace, Consolas, monospace" font-size="11">closure-gate — proof-pack.json</text>
+
+  <text x="692" y="108" fill="#67E8F9" font-family="ui-monospace, Consolas, monospace" font-size="12">$ proofloop verify --ticket INC-DEMO-042</text>
+  <text x="692" y="138" fill="#4ADE80" font-family="ui-monospace, Consolas, monospace" font-size="12">[PASS] HTTP Probe Engine .......... 200 OK</text>
+  <text x="692" y="162" fill="#4ADE80" font-family="ui-monospace, Consolas, monospace" font-size="12">[PASS] API Assertion Engine ....... schema ok</text>
+  <text x="692" y="186" fill="#4ADE80" font-family="ui-monospace, Consolas, monospace" font-size="12">[PASS] State Query Engine ......... healthy</text>
+  <text x="692" y="210" fill="#4ADE80" font-family="ui-monospace, Consolas, monospace" font-size="12">[PASS] Data Consistency Engine .... verified</text>
+  <text x="692" y="234" fill="#4ADE80" font-family="ui-monospace, Consolas, monospace" font-size="12">[PASS] Metrics &amp; Alarms Engine .... nominal</text>
+  <line x1="692" y1="252" x2="1116" y2="252" stroke="#1E293B"/>
+  <text x="692" y="276" fill="#E2E8F0" font-family="ui-monospace, Consolas, monospace" font-size="12">digest:    <tspan fill="#FCD34D">sha256:synthetic-demo-digest</tspan></text>
+  <text x="692" y="298" fill="#E2E8F0" font-family="ui-monospace, Consolas, monospace" font-size="12">signature: <tspan fill="#4ADE80">ECDSA-P256 · S3 Object Lock (365d)</tspan></text>
+  <rect x="668" y="328" width="476" height="4" rx="2" fill="url(#sreBar)"/>
+
+  <text x="56" y="348" fill="#64748B" font-family="ui-monospace, Consolas, monospace" font-size="11">Synthetic illustrative output · Zero production data</text>
+</svg>
